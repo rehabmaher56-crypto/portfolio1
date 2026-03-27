@@ -3,130 +3,39 @@
     padding: 0;
     box-sizing: border-box;
     font-family: "inter" sans-serif;
-}
-
-
-
-
-.navbar {
-    width: 100%;
-    height: 80px;
-    
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 4px 2%;
-    
-    background-image: url(image/WhatsApp\ Image\ 2026-03-12\ at\ 1.39.29\ AM.jpeg);
-    background-size: cover;
-    background-position: center;
-    box-shadow: 5px 5px 5px 2px rgba(25, 25, 45, 0.614);
-    position: fixed;
-    z-index: 10;
-
-}
-
-.navbar ul {
-    display: flex;
-    align-items: center;
-    padding: 50px;
-}
-
-.navbar h1 {
-    width: 30%;
-    font-size: 25px;
-    color: white;
-
-
-}
-
-.navbar ul li {
-    list-style-type: none;
-    margin-left: 50px;
-    font-size: 20px;
-
-}
-
-.navbar ul li :hover {
-    color: rgb(130, 229, 236);
-
-
-
-}
-
-.navbar ul li a {
-    text-decoration: none;
-    color: white;
-    transform: translate(20px);
-}
-
-
-
-.logo {
-    transition: 1s;
-    -webkit-text-stroke: 0.5px rgb(161, 208, 221);
-    cursor: pointer;
-
-}
-
-.logo:hover {
-    transform: skew(25deg);
-    color: rgb(1, 2, 27);
-    -webkit-text-stroke: 1px rgb(130, 229, 236);
-
-}
-
-.links a {
-    transition: all 1s;
-}
-
-
-
-@media (max-width:1200px){
-    .navbar h1 {
-        font-size: 22px;
-    }
-    .navbar ul li {
-        margin-left: 20px;
-        font-size: 18px;
-    }
-}
-
-
-@media (max-width:768px){
-    .navbar {
-        flex-direction:column;
-        height: auto;
-        padding: 4px 8%;
     }
 
-    .navbar h1 {
-        margin-bottom: 5px;
-        font-size: 20px;
-      
+.navbar-custom {
+      background-image: url(img/); /* حطي هنا رابط الصورة اللي تحبيها */
+      background-size: cover;
+      background-position: center;
     }
 
-    .navbar ul {
-        flex-direction: column;
-        gap: 15px;
-       
+    .navbar-custom .navbar-brand {
+      font-family: 'Georgia', serif;
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: gold; /* لون فاخر */
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7); /* تأثير فخم */
     }
 
-    .navbar ul li {
-        margin-left: 0;
-        font-size: 18px;
-    }
-}
-
-
-@media (max-width:480px){
-    .navbar h1 {
-        font-size: 18px;
+    .navbar-custom .nav-link {
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
     }
 
-    .navbar ul li {
-        font-size: 16px;
+    .navbar-custom .nav-link:hover {
+      color: gold;
     }
+
+    /* لتباعد اللينكات من اللوجو */
+    .navbar-nav {
+      margin-left: auto;
+    }
+
+
+
 
 }
 .contenair {
